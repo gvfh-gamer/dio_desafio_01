@@ -1,6 +1,7 @@
 package main
 
 import (
+	"fmt"
 	"strconv"
 	"time"
 )
@@ -10,7 +11,7 @@ func main() {
 }
 
 func pinPan(n int) {
-	for i := 9; i <= n; i++ {
+	for i := 1; i <= n; i++ {
 		time.Sleep(time.Millisecond * 300)
 		saida := ""
 
@@ -31,7 +32,7 @@ func pinPan(n int) {
 
 		}
 
-		println(saida)
+		fmt.Println(saida)
 
 	}
 }
