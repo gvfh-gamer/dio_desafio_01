@@ -9,6 +9,10 @@
 
 ### <center> GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gvfh-gamer&theme=blue-green)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=gvfh-developer&theme=blue-green)
 
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=gvfh-developer&layout=compact&theme=blue-green)
 
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=gvfh-developer&theme=blue-green)
+
+[![Repo Card](https://github-stats-extended.vercel.app/api/pin/?username=gvfh-developer&repo=dio_desafio_01&theme=blue-green)](https://github.com/gvfh-developer/dio_desafio_01)
